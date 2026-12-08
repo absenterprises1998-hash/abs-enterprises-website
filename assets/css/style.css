@@ -1,0 +1,132 @@
+:root{--navy:#101d35;--blue:#1769d2;--cyan:#21b6c7;--ink:#17243a;--muted:#65738a;--pale:#f3f7fc;--white:#fff;--line:#e3eaf2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);line-height:1.65}h1,h2,h3,h4{font-family:Manrope,sans-serif;line-height:1.15;margin:0 0 16px}p{margin:0 0 16px;color:var(--muted)}a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{background:#0b1528;color:#dce7f6;font-size:13px;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.topbar a{color:#fff}.navbar{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 25px #0b1d3510}.navinner{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope;font-weight:800;font-size:21px;color:var(--navy);letter-spacing:-.5px}.brandmark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-size:20px;font-weight:800}.brand small{display:block;font:600 9px 'DM Sans';letter-spacing:2px;color:var(--muted);margin-top:-4px}.navlinks{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:7px;background:var(--blue);color:white;font-weight:700;font-size:14px;transition:.2s;border:0;cursor:pointer}.btn:hover{background:#0d55b3;transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid #ffffff80;color:#fff}.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}.hero{background:linear-gradient(100deg,#0c1b33f2 0%,#10294bd9 48%,#0b2444a8 100%),url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:590px;display:flex;align-items:center;color:#fff;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:470px;height:470px;border:1px solid #ffffff20;border-radius:50%;right:5%;top:10%;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-content{max-width:690px;position:relative;z-index:1;padding:90px 0}.eyebrow{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:#48d1dc;font-weight:700;margin-bottom:20px}.hero h1{font-size:clamp(38px,5.4vw,66px);letter-spacing:-2px;margin-bottom:22px}.hero h1 span{color:#56d1db}.hero p{font-size:18px;color:#d2ddec;max-width:600px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.section{padding:92px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 48px}.section-head .eyebrow{color:var(--blue);margin-bottom:12px}.section-head h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.2px}.section-head p{font-size:16px}.products{background:var(--pale)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.product-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 35px #1c3b6010;transition:.25s}.product-card:hover{transform:translateY(-5px);box-shadow:0 18px 45px #1c3b601b}.product-img{height:245px;background-size:cover;background-position:center;position:relative}.product-img:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#071a31a8,transparent 65%)}.product-img.battery{background-image:url('../images/lithium-battery-products.jpg')}.product-img.wire{background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1000&q=80')}.product-body{padding:27px}.product-body h3{font-size:23px}.product-body p{margin-bottom:18px}.arrow{color:var(--blue);font-weight:700;font-size:14px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.feature{padding:28px 24px;border:1px solid var(--line);border-radius:12px;background:#fff}.feature-icon{width:48px;height:48px;border-radius:12px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:20px}.feature h3{font-size:18px}.feature p{font-size:14px;margin:0}.about{background:var(--navy);color:#fff}.about .section-head p{color:#b7c6d9}.about .section-head .eyebrow{color:#52d1dc}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.stat{padding:26px;border:1px solid #ffffff25;border-radius:12px;text-align:center}.stat strong{display:block;font:800 30px Manrope;color:#5bd2dc;margin-bottom:6px}.stat span{font-size:13px;color:#d0d9e7}.industries{background:#fff}.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.industry{padding:25px 15px;border:1px solid var(--line);border-radius:10px;text-align:center;font-weight:700;background:#fff}.industry b{display:block;font-size:27px;margin-bottom:10px}.contact{background:var(--pale)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}.contact-info h2{font-size:36px}.info-item{display:flex;gap:15px;margin:27px 0}.info-icon{width:44px;height:44px;flex:0 0 44px;border-radius:10px;background:#e2efff;color:var(--blue);display:grid;place-items:center;font-size:20px}.info-item strong{display:block;margin-bottom:3px}.info-item p{margin:0;font-size:14px}.formbox{background:#fff;padding:32px;border-radius:14px;box-shadow:0 12px 35px #1c3b6010}.formbox h3{font-size:24px;margin-bottom:8px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:700}.field input,.field textarea,.field select{width:100%;padding:13px 14px;border:1px solid #dce4ee;border-radius:7px;font:14px 'DM Sans';outline:none}.field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769d21a}.field textarea{min-height:110px;resize:vertical}.form-note{font-size:12px;margin-top:12px}.footer{background:#0b1528;color:#d2ddec;padding:55px 0 20px}.footergrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px;padding-bottom:35px}.footer p{color:#aab8ca;font-size:14px}.footer h4{color:#fff;font-size:16px}.footer a{display:block;color:#b8c6d8;font-size:14px;margin:8px 0}.copyright{border-top:1px solid #ffffff20;padding-top:18px;font-size:12px;color:#9eacc0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobile-cta{display:none}
+@media(max-width:800px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;padding:22px 25px;box-shadow:0 15px 20px #0001;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.menu{display:block}.navinner>.btn{display:none}.hero{min-height:540px}.features{grid-template-columns:repeat(2,1fr)}.industry-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.footergrid{grid-template-columns:1fr 1fr}.footergrid>div:first-child{grid-column:1/-1}}
+@media(max-width:540px){.container{width:min(100% - 30px,1160px)}.topbar .container{justify-content:center}.hero-content{padding:75px 0}.hero h1{letter-spacing:-1px}.section{padding:68px 0}.grid,.features,.stats{grid-template-columns:1fr}.product-img{height:210px}.industry-grid{grid-template-columns:repeat(2,1fr)}.formbox{padding:22px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footergrid{grid-template-columns:1fr}.footergrid>div:first-child{grid-column:auto}.copyright{display:block}.copyright span{display:block;margin-top:8px}}
+
+/* ABS monogram and brand system */
+.brandmark{width:76px;height:52px;border-radius:13px;background:linear-gradient(135deg,#1265d2 0%,#12b7c5 100%);display:grid;place-items:center;box-shadow:0 8px 18px #1769d233;flex:0 0 76px}
+.abs-logo{width:64px;height:36px;display:block}.brand{gap:14px}.brand small{letter-spacing:2.2px}
+/* Clean, consistent contact and feature icons */
+.info-icon{width:48px;height:48px;flex:0 0 48px;border-radius:50%;background:#fff;border:1px solid #dce8f5;color:#1769d2;display:grid;place-items:center;font-size:19px;box-shadow:0 5px 16px #17385d0d;transition:transform .25s ease,color .25s ease,border-color .25s ease}
+.info-item:hover .info-icon{transform:translateY(-3px) scale(1.06);color:#0aa8b7;border-color:#8edbe3}.info-item p a{overflow-wrap:anywhere}
+.feature-icon{width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid #dce8f5;color:var(--blue);box-shadow:0 5px 16px #17385d0b}
+/* Photo-backed industry cards with readable text overlay and hover lift */
+.industry-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.industry{position:relative;isolation:isolate;min-height:220px;padding:0;border:0;border-radius:15px;overflow:hidden;display:flex;align-items:flex-end;text-align:left;color:#fff;background:#12243b;box-shadow:0 12px 28px #142c4818;transition:transform .35s ease,box-shadow .35s ease}
+.industry::before{content:"";position:absolute;inset:0;z-index:-2;background-image:var(--industry-image);background-position:center;background-size:cover;transition:transform .55s ease}
+.industry::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07172b08 5%,#07172b35 42%,#07172be8 100%);transition:background .35s ease}
+.industry b{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff65;border-radius:12px;background:#ffffff1c;backdrop-filter:blur(8px);font-size:19px;margin:0 0 12px;color:#fff}
+.industry span{display:block;padding:22px;width:100%;font-size:16px;line-height:1.35;font-weight:700}
+.industry:hover{transform:translateY(-8px);box-shadow:0 22px 40px #142c4830}.industry:hover::before{transform:scale(1.09)}
+.industry:hover::after{background:linear-gradient(180deg,#07172b08 0%,#0759a85c 45%,#07172bf2 100%)}
+.industry:focus-visible{outline:3px solid #20b7c6;outline-offset:4px}
+.industry:nth-child(1){--industry-image:url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(2){--industry-image:url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(3){--industry-image:url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(4){--industry-image:url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(5){--industry-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(6){--industry-image:url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(7){--industry-image:url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85')}
+.industry:nth-child(8){--industry-image:url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=85')}
+@media(max-width:800px){.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.industry{min-height:205px}}
+@media(max-width:540px){.brandmark{width:65px;height:48px;flex-basis:65px}.abs-logo{width:56px}.brand{font-size:18px;gap:10px}.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.industry{min-height:175px}.industry span{padding:15px;font-size:14px}.industry b{width:36px;height:36px;font-size:16px;margin-bottom:9px}}
+@media(prefers-reduced-motion:reduce){.industry,.industry::before,.industry::after,.info-icon{transition:none}}
+
+
+/* Selected official ABS circular logo */
+.brand-image{display:inline-flex;align-items:center;gap:0;width:275px;height:70px;flex:0 1 275px}
+.brand-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+.footer-brand-image{background:#fff;border-radius:10px;padding:5px 12px;width:270px;height:76px;box-shadow:0 8px 24px #0002}
+@media(max-width:540px){.brand-image{width:225px;height:60px;flex-basis:225px}.footer-brand-image{width:245px;height:68px}}
+
+
+/* Final selected circular ABS logo: used consistently in header and footer */
+.brand-image{display:inline-flex!important;align-items:center;justify-content:flex-start;width:360px;height:92px;max-width:100%;flex:0 1 360px;gap:0}
+.brand-image img{display:block!important;width:100%;height:100%;object-fit:contain;object-position:left center}
+.footer-brand-image{width:320px;height:82px;background:transparent;padding:0;box-shadow:none;border-radius:0}
+@media(max-width:600px){.brand-image{width:270px;height:72px;flex-basis:270px}.footer-brand-image{width:260px;height:68px}}
+
+
+/* Final header logo spacing: preserve its visual size while giving the circle breathing room */
+.navinner{height:100px;min-height:100px;padding-top:9px;padding-bottom:9px;box-sizing:border-box}
+.brand-image{width:350px;height:76px;max-width:350px;flex:0 1 350px;display:flex;align-items:center;overflow:visible}
+.brand-image img{width:100%;height:100%;object-fit:contain;object-position:left center;display:block}
+.navinner .brand-image{align-self:center}
+@media(max-width:900px){.navinner{height:92px;min-height:92px}.brand-image{width:300px;height:70px;flex-basis:300px}}
+@media(max-width:600px){.navinner{height:84px;min-height:84px;padding-top:7px;padding-bottom:7px}.brand-image{width:250px;height:66px;flex-basis:250px}}
+/* Footer contrast-safe logo: blue circular emblem, white ABS and title-case white Enterprises */
+.footer-brand{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;max-width:100%;min-height:68px}
+.footer-brand img{display:block;width:68px;height:68px;object-fit:contain;flex:0 0 68px}
+.footer-brand span{font-family:Manrope,Arial,sans-serif;font-size:30px;font-weight:700;letter-spacing:-.7px;color:#fff;line-height:1}
+@media(max-width:600px){.footer-brand img{width:58px;height:58px;flex-basis:58px}.footer-brand span{font-size:25px}}
+
+
+/* Footer brand lockup: keep circular ABS emblem and Enterprises on the same line */
+.footer-brand{
+  display:flex!important;
+  flex-direction:row!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:10px!important;
+  width:max-content!important;
+  max-width:100%!important;
+  white-space:nowrap!important;
+  min-height:60px;
+}
+.footer-brand img{
+  display:block!important;
+  width:60px!important;
+  height:60px!important;
+  flex:0 0 60px!important;
+  object-fit:contain;
+}
+.footer-brand span{
+  display:inline-block!important;
+  white-space:nowrap!important;
+  flex:0 0 auto!important;
+  font-size:25px!important;
+  line-height:1!important;
+  font-weight:650!important;
+  letter-spacing:-.5px!important;
+  color:#fff!important;
+}
+@media(max-width:600px){
+  .footer-brand{gap:8px!important}
+  .footer-brand img{width:52px!important;height:52px!important;flex-basis:52px!important}
+  .footer-brand span{font-size:22px!important}
+}
+
+
+/* Enquiry form inline validation */
+.field-error{display:none;color:#dc2626;font-size:12px;font-weight:600;line-height:1.4;margin-top:6px}
+.field-error.show{display:block}
+#enquiry .field input.invalid,
+#enquiry .field select.invalid,
+#enquiry .field textarea.invalid{border:1.5px solid #dc2626!important;background:#fff7f7!important;box-shadow:0 0 0 3px rgba(220,38,38,.10)!important;outline:none}
+#enquiry .field label{display:block}
+#enquiry .field input:focus,
+#enquiry .field select:focus,
+#enquiry .field textarea:focus{outline:none}
+
+
+/* Footer wordmark uppercase, balanced beside the ABS emblem */
+.footer-brand span{
+  text-transform:uppercase!important;
+  font-size:21px!important;
+  font-weight:700!important;
+  letter-spacing:.6px!important;
+  white-space:nowrap!important;
+}
+@media(max-width:600px){
+  .footer-brand span{font-size:18px!important;letter-spacing:.35px!important}
+}
+
+
+.form-status{display:none;margin-top:14px;padding:12px 14px;border-radius:9px;font-size:14px;font-weight:600;line-height:1.45}
+.form-status.success{display:block;color:#166534;background:#f0fdf4;border:1px solid #86efac}
+.form-status.error{display:block;color:#991b1b;background:#fef2f2;border:1px solid #fca5a5}
+#enquiry-submit:disabled{opacity:.7;cursor:wait}
+
+.hp-field{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+
+.footer-description{margin-top:20px}
